@@ -1,0 +1,11 @@
+import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
+import Mathlib.NumberTheory.DirichletCharacter.Bounds
+import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Algebra.Order.Chebyshev
+import Mathlib.RingTheory.ZMod.UnitsCyclic
+import Mathlib.Data.Nat.Factorization.Induction
+import Mathlib.Analysis.SpecificLimits.Normed
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.GroupTheory.Index

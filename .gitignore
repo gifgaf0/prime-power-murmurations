@@ -1,0 +1,7 @@
+.lake/
+/*.log
+!axioms_even.log
+*.bak
+__pycache__/
+*.pyc
+.DS_Store

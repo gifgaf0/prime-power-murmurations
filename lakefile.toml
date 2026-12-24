@@ -1,0 +1,16 @@
+name = "PrimeCubeMurmurations"
+defaultTargets = ["PrimeCubeMurmurations", "OddPowerMurmurations", "EvenPowerMurmurations"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "64fa0ec729a582e831181e61b95941f69a967587"
+
+[[lean_lib]]
+name = "PrimeCubeMurmurations"
+
+[[lean_lib]]
+name = "OddPowerMurmurations"
+
+[[lean_lib]]
+name = "EvenPowerMurmurations"

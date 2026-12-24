@@ -1,0 +1,8 @@
+import EvenPowerMurmurations.TZero
+import EvenPowerMurmurations.CyclotomicParity
+import EvenPowerMurmurations.PrimeSeparation
+import EvenPowerMurmurations.ExactValues
+import EvenPowerMurmurations.TopLevel
+import EvenPowerMurmurations.Separation
+import EvenPowerMurmurations.SecondMomentEven
+import EvenPowerMurmurations.CurveFour

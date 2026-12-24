@@ -1,0 +1,147 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+============================================================================== 
+PART 1  Universal t = 0 invariance for even j
+nu_0^(j)(q) = N_q(-4) for j in {2,4,6,8,10,12}, q = 1..200: failures []
+delta_0^(4)(n) [from nu_def] = chi_-4(n) for n = 1..400: failures []
+R_c^(j)(0) = R_c^(2)(0) for j in {4,6,8,12}, c = 1..120: failures []
+   M =     10: F_M(0) - pi/4 = -4.992e-02,  M (F_M(0) - pi/4) = -0.4992
+   M =    100: F_M(0) - pi/4 = -5.000e-03,  M (F_M(0) - pi/4) = -0.5000
+   M =   1000: F_M(0) - pi/4 = -5.000e-04,  M (F_M(0) - pi/4) = -0.5000
+   M =  10000: F_M(0) - pi/4 = -5.000e-05,  M (F_M(0) - pi/4) = -0.5000
+   M = 100000: F_M(0) - pi/4 = -5.000e-06,  M (F_M(0) - pi/4) = -0.5000
+W(l,0) = (1 + chi_-4(l) l)/(l^2 - 1) for odd l <= 61 [definition]: max err 1.1e-16
+W^(2)(2^n,0), n=1..4: [np.float64(0.333333333333), np.float64(-0.333333333333), np.float64(-0.0), np.float64(-0.0)];  W^(4)(2^n,0), n=1..5: [np.float64(0.333333333333), np.float64(-0.333333333333), np.float64(-0.0), np.float64(-0.0), np.float64(-0.0)]
+ordered sums sum_{c<=C} W^(2)(c,0) - pi/4: C=1e2: +1.70e-02, C=1e3: +8.05e-04, C=1e4: +3.33e-04, C=1e5: +1.06e-04, C=1e6: -1.21e-05;  sum_c |W(c,0)| up to 1e6 = 9.97 (grows like log C)
+============================================================================== 
+PART 2  Stopping of levels and exact local evaluations
+max|B(l^s)| / max|B(l^(s+1))| at the last level s = sBound(l,j) (LevelsGen.lean) and the next:
+   j= 1  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^1: 0.25/4e-16  7^1: 0.17/6e-15
+   j= 2  2^3: 0.00/5e-16  3^1: 1.00/8e-16  5^1: 1.50/2e-16  7^1: 1.00/6e-15
+   j= 3  2^1: 1.00/1e-16  3^2: 2.82/3e-15  5^1: 0.25/4e-16  7^1: 2.15/7e-15
+   j= 4  2^4: 5.66/2e-15  3^1: 1.00/7e-16  5^1: 2.62/8e-16  7^1: 1.00/6e-15
+   j= 5  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^2: 4.07/3e-15  7^1: 0.17/6e-15
+   j= 6  2^3: 0.00/5e-16  3^2: 5.64/4e-15  5^1: 1.50/3e-16  7^1: 2.69/8e-15
+   j= 7  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^1: 0.25/5e-16  7^2: 5.24/2e-14
+   j= 8  2^5: 0.00/2e-15  3^1: 1.00/8e-16  5^1: 2.62/8e-16  7^1: 1.00/6e-15
+   j= 9  2^1: 1.00/1e-16  3^3: 5.19/7e-15  5^1: 0.25/5e-16  7^1: 2.15/7e-15
+   j=10  2^3: 0.00/5e-16  3^1: 1.00/7e-16  5^2: 8.15/4e-15  7^1: 1.00/6e-15
+   j=11  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^1: 0.25/4e-16  7^1: 0.17/6e-15
+   j=12  2^4: 5.66/2e-15  3^2: 5.64/4e-15  5^1: 2.62/8e-16  7^1: 2.69/7e-15
+   j=13  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^1: 0.25/5e-16  7^1: 0.17/6e-15
+   j=14  2^3: 0.00/5e-16  3^1: 1.00/8e-16  5^1: 1.50/4e-16  7^2:10.48/2e-14
+   j=15  2^1: 1.00/1e-16  3^2: 2.82/3e-15  5^2: 4.07/4e-15  7^1: 2.15/7e-15
+   j=16  2^6:22.19/6e-15  3^1: 1.00/7e-16  5^1: 2.62/8e-16  7^1: 1.00/6e-15
+   j=17  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^1: 0.25/4e-16  7^1: 0.17/6e-15
+   j=18  2^3: 0.00/5e-16  3^3:10.37/9e-15  5^1: 1.50/3e-16  7^1: 2.69/7e-15
+   j=19  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^1: 0.25/4e-16  7^1: 0.17/6e-15
+   j=20  2^4: 5.66/2e-15  3^1: 1.00/8e-16  5^2: 9.92/7e-15  7^1: 1.00/6e-15
+   j=21  2^1: 1.00/1e-16  3^2: 2.82/3e-15  5^1: 0.25/4e-16  7^2: 6.99/2e-14
+   j=22  2^3: 0.00/5e-16  3^1: 1.00/7e-16  5^1: 1.50/2e-16  7^1: 1.00/6e-15
+   j=23  2^1: 1.00/1e-16  3^1: 0.50/8e-16  5^1: 0.25/4e-16  7^1: 0.17/6e-15
+   j=24  2^5: 0.00/2e-15  3^2: 5.64/4e-15  5^1: 2.62/8e-16  7^1: 2.69/7e-15
+=> the vanishing bound l^(sBound+1) = 0 holds in every case; at odd l the top level l^(v_l(j)+1) is always nonzero (sharp), but at l = 2 the level 2^(v_2(j)+2) VANISHES when v_2(j) = 1 or 3 (j = 2, 6, ..., 8, 24).
+2-adic top nonzero level 2^n by v_2(j), j: (v_2, n): {1: (0, 1), 2: (1, 2), 6: (1, 2), 4: (2, 4), 12: (2, 4), 8: (3, 4), 24: (3, 4), 16: (4, 6), 48: (4, 6), 32: (5, 7), 64: (6, 8)}
+   => top level: v_2 = 0 -> 2, 1 -> 4, 2 -> 16, 3 -> 16, 4 -> 64, 5 -> 128, 6 -> 256 (sharp bound v_2+2 fails exactly at v_2 = 1, 3 here)
+j = 4 vs 8: B^(4)(2^n;.) = B^(8)(2^n;.) for n <= 9 (max diff 2.9e-15); they differ at primes l = 1 mod 8: max|B^(4)(l;.) - B^(8)(l;.)| = {17: np.float64(2.4373907067199894), 41: np.float64(1.8126508084632285), 89: np.float64(3.3755566358363156), 97: np.float64(2.00714716989949)}
+B^(j)(4;u) values, j = 1..12: {1: [np.float64(0.0)], 2: [np.float64(-2.0)], 3: [np.float64(0.0)], 4: [np.float64(-2.0)], 5: [np.float64(0.0)], 6: [np.float64(-2.0)], 7: [np.float64(0.0)], 8: [np.float64(-2.0)], 9: [np.float64(0.0)], 10: [np.float64(-2.0)], 11: [np.float64(0.0)], 12: [np.float64(-2.0)]}
+B^(j)(16;u) vs 4 sqrt2 chi_8(u) [4|j] or 0 [else], j = 1..24: max err 1.3e-15
+l=3: max|B^(2l)(l^2;u) - 2 B^(l)(l^2;u)| = 1.1e-15;  sum_u B^(2l)(l^2;u)^2 = 108.000000 (4 l^3 = 108);  sum_u B^(2l) = -5.6e-15
+l=5: max|B^(2l)(l^2;u) - 2 B^(l)(l^2;u)| = 1.8e-15;  sum_u B^(2l)(l^2;u)^2 = 500.000000 (4 l^3 = 500);  sum_u B^(2l) = +7.1e-15
+l=7: max|B^(2l)(l^2;u) - 2 B^(l)(l^2;u)| = 8.9e-15;  sum_u B^(2l)(l^2;u)^2 = 1372.000000 (4 l^3 = 1372);  sum_u B^(2l) = -2.4e-13
+general level-l^2 formula B^(j)(l^2;u) = (l/|G_j|) sum_(z in U, z^2 in G_j) e(2uz/l^2), l | j: max err 4.1e-13 over (j,l) = [(6, 3), (12, 3), (18, 3), (10, 5), (30, 5), (30, 3), (14, 7), (21, 7), (9, 3), (15, 5)]
+j = 3 vs 9: max|B^(3)(27)| = 2.7e-15, max|B^(9)(27)| = 5.187  (so nu_3 != nu_9 at c = 27)
+============================================================================== 
+PART 3  Prime level, d = gcd(j, l-1) = 2r even: paired Gauss-sum formula
+j= 2, odd l <= 73: max err 7.5e-15;  constant B(l;.) at (l, value) = [(3, np.float64(-1.0)), (5, np.float64(1.5)), (7, np.float64(-1.0)), (11, np.float64(-1.0)), (13, np.float64(1.166667)), (17, np.float64(1.125)), (19, np.float64(-1.0)), (23, np.float64(-1.0))] ...
+j= 4, odd l <= 73: max err 5.0e-14;  constant B(l;.) at (l, value) = [(3, np.float64(-1.0)), (7, np.float64(-1.0)), (11, np.float64(-1.0)), (19, np.float64(-1.0)), (23, np.float64(-1.0)), (31, np.float64(-1.0)), (43, np.float64(-1.0)), (47, np.float64(-1.0))] ...
+j= 6, odd l <= 73: max err 7.4e-14;  constant B(l;.) at (l, value) = [(3, np.float64(-1.0)), (5, np.float64(1.5)), (11, np.float64(-1.0)), (17, np.float64(1.125)), (23, np.float64(-1.0)), (29, np.float64(1.071429)), (41, np.float64(1.05)), (47, np.float64(-1.0))] ...
+j= 8, odd l <= 73: max err 6.0e-14;  constant B(l;.) at (l, value) = [(3, np.float64(-1.0)), (7, np.float64(-1.0)), (11, np.float64(-1.0)), (19, np.float64(-1.0)), (23, np.float64(-1.0)), (31, np.float64(-1.0)), (43, np.float64(-1.0)), (47, np.float64(-1.0))] ...
+j=12, odd l <= 73: max err 1.9e-13;  constant B(l;.) at (l, value) = [(3, np.float64(-1.0)), (11, np.float64(-1.0)), (23, np.float64(-1.0)), (47, np.float64(-1.0)), (59, np.float64(-1.0)), (71, np.float64(-1.0))]
+   (B(l;.) is constant exactly when d = 2, with value (1 + chi_-4(l) l)/(l - 1): -1 for l = 3 mod 4 and (l+1)/(l-1) for l = 1 mod 4)
+j=4: l <= 101 prime to 2j: W(l,t) = (1+chi_-4(l) l)/(l^2-1) for l | t (max err 1.2e-16); max_(l not | t) |W(l,t)| (l-1)^(3/2) = 2.044 (<= j = 4: True)
+j=6: l <= 101 prime to 2j: W(l,t) = (1+chi_-4(l) l)/(l^2-1) for l | t (max err 1.2e-16); max_(l not | t) |W(l,t)| (l-1)^(3/2) = 3.686 (<= j = 6: True)
+j=8: l <= 101 prime to 2j: W(l,t) = (1+chi_-4(l) l)/(l^2-1) for l | t (max err 1.2e-16); max_(l not | t) |W(l,t)| (l-1)^(3/2) = 4.956 (<= j = 8: True)
+============================================================================== 
+PART 4  The curve C_t: Y^2 = t^2 - 4X^j (genus (j-2)/2) and E_l(t)
+j=2: E_l(t) [N_q definition] vs 1 - (a l + chi_-4(l) l + 1)/((l^2-1)(l-1)): 547 pairs, 3 <= l <= 59, l not | 2jt: max err 1.1e-16
+      a_l(t): brute projective count == hyperellcharpoly (0 pairs) == Jacobian ellap (547 pairs); a = 0 at supersingular l: True;  l | t: E = 1 + (1+chi l)/(l^2-1) on 29 pairs, max err 2.2e-16
+j=4: E_l(t) [N_q definition] vs 1 - (a l + chi_-4(l) l + 1)/((l^2-1)(l-1)): 547 pairs, 3 <= l <= 59, l not | 2jt: max err 2.2e-16
+      a_l(t): brute projective count == hyperellcharpoly (547 pairs) == Jacobian ellap (547 pairs); a = 0 at supersingular l: True;  l | t: E = 1 + (1+chi l)/(l^2-1) on 29 pairs, max err 2.2e-16
+j=6: E_l(t) [N_q definition] vs 1 - (a l + chi_-4(l) l + 1)/((l^2-1)(l-1)): 523 pairs, 3 <= l <= 59, l not | 2jt: max err 2.2e-16
+      a_l(t): brute projective count == hyperellcharpoly (523 pairs) == Jacobian ellap (523 pairs); a = 0 at supersingular l: True;  l | t: E = 1 + (1+chi l)/(l^2-1) on 17 pairs, max err 2.2e-16
+   Jacobians: j = 4: y^2 = x^3 + 16 t^2 x (j-invariant 1728); j = 6: Jac(C_t) ~ E1 x E2 with E1: y^2 = x^3 + 16 t^2, E2: y^2 = x^3 - 4 t^4 (both j-invariant 0)
+a_l(t) constant on classes of t mod squares (j=4, l = 1 mod 4) / cubes (j=6, l = 1 mod 3), l < 400: failures []
+nu_t(l) - 1 = chi_-4(l) for l | t, l not | 2j (j = 4, 6; l <= 19): failures []
+============================================================================== 
+PART 5  Lambda_j for j = 2 (control), 4, 6: t-series and ordered point-mass sums
+j=2: truncated product at t = 0: 0.785440 (P=2e6), 0.785400 (P=1e6); pi/4 = 0.785398; f_j(0) set to pi/4.  f_2(1..6) = [0.718803 1.797009 0.479202 1.078205 0.958405 1.198006];  max_(t>=1) |f(P=2e6) - f(P=1e6)| = 1.5e-10  (6 s)
+   [8,10]: J_2(0) = 0.1481066026;  t-series Lambda_2 = -1.7077790  (P=1e6: -1.7077790; |t|<=3000: -1.7077790)
+   [0.6,1.5]: J_2(0) = 0.1972077039;  t-series Lambda_2 = +1.1039898  (P=1e6: +1.1039898; |t|<=500: +1.1039898)
+j=4: truncated product at t = 0: 0.785440 (P=2e6), 0.785400 (P=1e6); pi/4 = 0.785398; f_j(0) set to pi/4.  f_4(1..6) = [0.647299 2.104615 0.563328 0.970948 0.904317 0.927405];  max_(t>=1) |f(P=2e6) - f(P=1e6)| = 1.1e-06  (74 s)
+   [8,10]: J_4(0) = 0.0855564991;  t-series Lambda_4 = -1.6808628  (P=1e6: -1.6808627; |t|<=3000: -1.6808628)
+   [0.6,1.5]: J_4(0) = 0.1964988903;  t-series Lambda_4 = +1.1844627  (P=1e6: +1.1844626; |t|<=500: +1.1844627)
+j=6: truncated product at t = 0: 0.785440 (P=2e6), 0.785400 (P=1e6); pi/4 = 0.785398; f_j(0) set to pi/4.  f_6(1..6) = [0.748471 2.15026  0.410423 0.814555 0.847236 1.399215];  max_(t>=1) |f(P=2e6) - f(P=1e6)| = 1.6e-06  (78 s)
+   [8,10]: J_6(0) = 0.0712564807;  t-series Lambda_6 = -1.5941781  (P=1e6: -1.5941777; |t|<=3000: -1.5941781)
+   [0.6,1.5]: J_6(0) = 0.1963490826;  t-series Lambda_6 = +1.2323645  (P=1e6: +1.2323645; |t|<=500: +1.2323645)
+
+j  bump          t-series     c<=1000     c<=3000    c<=10000    c<=30000    c<=60000
+2  [8,10]       -1.707779   -1.707525   -1.707663   -1.707678   -1.707798   -1.707782
+2  [0.6,1.5]    +1.103990   +1.104250   +1.104108   +1.104091   +1.103971   +1.103987
+   (FFT B(l;.) vs definition at l = 11,13,17,29,37 for j=2: max diff 2.2e-15)
+4  [8,10]       -1.680863   -1.680576   -1.680519   -1.680592   -1.680909   -1.680905
+4  [0.6,1.5]    +1.184463   +1.184890   +1.184759   +1.184554   +1.184449   +1.184455
+   (FFT B(l;.) vs definition at l = 11,13,17,29,37 for j=4: max diff 2.2e-15)
+6  [8,10]       -1.594178   -1.592657   -1.593621   -1.593977   -1.594352   -1.594230
+6  [0.6,1.5]    +1.232365   +1.232633   +1.232680   +1.232524   +1.232346   +1.232371
+   (FFT B(l;.) vs definition at l = 11,13,17,29,37 for j=6: max diff 1.8e-15)
+quoted for comparison (not recomputed): [8,10]: L1 = +0.859, L2 = -1.708, L3 = +0.9225596, L5 = +0.880120278;  [0.6,1.5]: +1.145, +1.104, +1.2132609, +1.170735454
+============================================================================== 
+PART 6  Eichler-Selberg at p^j (j even) and the second moment
+Tr_k(p^j), j = 4, 6, 8, Eichler-Selberg (with t = +-2p^(j/2), H(0) = -1/12, middle divisor) vs PARI mftraceform: 42 cases, exact mismatches []
+   normalized: the t = +-2p^(j/2) terms give +(k-1)/(12 p^(j/2)) and the middle divisor -1/2
+   K=400: |sum h(k) i^k (k-1)| / sum h(k)(k-1) = 4.4e-11;  |sum h(k) i^k| / sum h(k) = 4.4e-11
+   K=1000: |sum h(k) i^k (k-1)| / sum h(k)(k-1) = 2.0e-16;  |sum h(k) i^k| / sum h(k) = 1.9e-16
+   K=4000: |sum h(k) i^k (k-1)| / sum h(k)(k-1) = 1.0e-18;  |sum h(k) i^k| / sum h(k) = 8.8e-18
+j= 2: Q(q) <= 4 j^omega(q) tau(q) q for every t mod 2q, q <= 120 and prime powers to 729: max Q/bound = 0.250;  max_k #{b^j = 1 mod 2^k} / (2 * 2^v_2(j)) = 1.00
+j= 4: Q(q) <= 4 j^omega(q) tau(q) q for every t mod 2q, q <= 120 and prime powers to 729: max Q/bound = 0.250;  max_k #{b^j = 1 mod 2^k} / (2 * 2^v_2(j)) = 1.00
+j= 6: Q(q) <= 4 j^omega(q) tau(q) q for every t mod 2q, q <= 120 and prime powers to 729: max Q/bound = 0.250;  max_k #{b^j = 1 mod 2^k} / (2 * 2^v_2(j)) = 1.00
+j= 8: Q(q) <= 4 j^omega(q) tau(q) q for every t mod 2q, q <= 120 and prime powers to 729: max Q/bound = 0.250;  max_k #{b^j = 1 mod 2^k} / (2 * 2^v_2(j)) = 1.00
+j=12: Q(q) <= 4 j^omega(q) tau(q) q for every t mod 2q, q <= 120 and prime powers to 729: max Q/bound = 0.250;  max_k #{b^j = 1 mod 2^k} / (2 * 2^v_2(j)) = 1.00
+============================================================================== 
+PART 7  Complete separation: the prime-level 2^b argument, and the dominant atoms
+(j, j', l): |<chi^2, (l-1)(B^(j')-B^(j))> - (l-1)(g(chi)^2+g(chi eps)^2)|, |g(chi)^2+g(chi eps)^2 - 2 g(chi^2) S|, N = #{x: x(1-x) in squares} (= (l-3)/2, odd), |S|, max_u |B^(j') - B^(j)|:
+   ( 1, 4,  5): 1.1e-14  3.2e-15  N=  1  |S|=  1.000  maxdiff=2.368
+   ( 1, 4, 13): 6.8e-13  4.5e-14  N=  5  |S|=  3.000  maxdiff=2.886
+   ( 1, 4, 17): 2.1e-12  1.4e-13  N=  7  |S|=  1.000  maxdiff=1.578
+   ( 2, 4,  5): 1.0e-14  3.2e-15  N=  1  |S|=  1.000  maxdiff=1.118
+   ( 2, 4, 13): 6.7e-13  4.5e-14  N=  5  |S|=  3.000  maxdiff=1.803
+   ( 2, 4, 17): 2.2e-12  1.4e-13  N=  7  |S|=  1.000  maxdiff=0.515
+   ( 4, 8, 17): 9.9e-13  6.0e-14  N=  7  |S|=  3.000  maxdiff=2.437
+   ( 4, 8, 41): 1.8e-11  5.4e-13  N= 19  |S|=  3.000  maxdiff=1.813
+   ( 4, 8, 73): 8.4e-11  1.4e-12  N= 35  |S|=  1.000  maxdiff=0.390
+   ( 3,12,  5): 1.1e-14  3.2e-15  N=  1  |S|=  1.000  maxdiff=2.368
+   ( 3,12, 13): 6.9e-13  4.5e-14  N=  5  |S|=  3.000  maxdiff=7.066
+   ( 3,12, 17): 2.1e-12  1.4e-13  N=  7  |S|=  1.000  maxdiff=1.578
+   ( 6,24, 17): 1.1e-12  6.0e-14  N=  7  |S|=  3.000  maxdiff=2.953
+   ( 6,24, 41): 1.7e-11  5.4e-13  N= 19  |S|=  3.000  maxdiff=3.413
+   ( 6,24, 73): 7.9e-11  1.4e-12  N= 35  |S|=  1.000  maxdiff=6.110
+   ( 8,16, 17): 1.1e-12  8.1e-14  N=  7  |S|=  1.828  maxdiff=4.877
+   ( 8,16, 97): 6.2e-11  1.0e-12  N= 47  |S|=  4.172  maxdiff=4.841
+   ( 8,16,113): 2.4e-10  2.2e-12  N= 55  |S|=  4.657  maxdiff=3.990
+   ( 4,16, 17): 1.2e-12  8.1e-14  N=  7  |S|=  1.828  maxdiff=7.314
+   ( 4,16, 97): 6.3e-11  1.0e-12  N= 47  |S|=  4.172  maxdiff=6.848
+   ( 4,16,113): 2.5e-10  2.2e-12  N= 55  |S|=  4.657  maxdiff=7.101
+   (12,24, 17): 1.0e-12  6.0e-14  N=  7  |S|=  3.000  maxdiff=2.437
+   (12,24, 41): 1.7e-11  5.4e-13  N= 19  |S|=  3.000  maxdiff=1.813
+   (12,24, 73): 7.8e-11  1.4e-12  N= 35  |S|=  1.000  maxdiff=5.337
+   ( 1, 8, 17): 1.1e-12  6.0e-14  N=  7  |S|=  3.000  maxdiff=4.015
+   ( 1, 8, 41): 1.8e-11  5.4e-13  N= 19  |S|=  3.000  maxdiff=4.438
+   ( 1, 8, 73): 8.3e-11  1.4e-12  N= 35  |S|=  1.000  maxdiff=2.116
+   ( 2,16, 17): 1.2e-12  8.1e-14  N=  7  |S|=  1.828  maxdiff=6.799
+   ( 2,16, 97): 5.7e-11  1.0e-12  N= 47  |S|=  4.172  maxdiff=5.633
+   ( 2,16,113): 2.4e-10  2.2e-12  N= 55  |S|=  4.657  maxdiff=8.430
+   note: x(1-x) is a square, so chi(x(1-x)) is a 2^(b-1)-th root of unity; S lies in Z[zeta_(2^(b-1))].
+[8,10], atom (c,m) = (3,1) at y = 9: j=1: B=+0.50 atom +0.8500 / Lambda +0.8590 (99%);  j=2: B=-1.00 atom -1.6988 / Lambda -1.7078 (99%);  j=3: B=+0.50 atom +0.8491 / Lambda +0.9226 (92%);  j=4: B=-1.00 atom -1.6978 / Lambda -1.6809 (101%);  j=5: B=+0.50 atom +0.8488 / Lambda +0.8801 (96%);  j=6: B=-1.00 atom -1.6975 / Lambda -1.5942 (106%)
+[0.6,1.5], atom (c,m) = (1,1) at y = 1: j=1: B=+1.00 atom +1.1054 / Lambda +1.1450 (97%);  j=2: B=+1.00 atom +1.1200 / Lambda +1.1040 (101%);  j=3: B=+1.00 atom +1.1229 / Lambda +1.2133 (93%);  j=4: B=+1.00 atom +1.1240 / Lambda +1.1845 (95%);  j=5: B=+1.00 atom +1.1245 / Lambda +1.1707 (96%);  j=6: B=+1.00 atom +1.1249 / Lambda +1.2324 (91%)
+
+all checks passed, 749 s

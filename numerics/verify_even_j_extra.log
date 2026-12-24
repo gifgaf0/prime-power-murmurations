@@ -1,0 +1,22 @@
+1. odd top levels
+  j= 9 l=3 level  27: sum_u B^2 = 243.0000
+  j=18 l=3 level  27: sum_u B^2 = 972.0000
+  j=27 l=3 level  81: sum_u B^2 = 2187.0000
+  j= 6 l=3 level   9: sum_u B^2 = 108.0000
+  j=25 l=5 level 125: sum_u B^2 = 3125.0000
+  j=10 l=5 level  25: sum_u B^2 = 500.0000
+  j=49 l=7 level 343: sum_u B^2 = 16807.0000
+  max |B^(3)(27;u)| = 8.05e-16
+2. Proposition 3.6
+  364 pairs (l, t), 0 failures
+  birational map, 500 random rational points: True
+3. Lemma 6.2
+  l= 13 ord chi= 4: coefficient error 2.2e-11, pair error 2.8e-14, #T=5
+  l= 17 ord chi= 8: coefficient error 6.4e-11, pair error 2.9e-14, #T=7
+  l= 17 ord chi=16: coefficient error 1.0e-10, pair error 3.9e-14, #T=7
+  l= 29 ord chi= 4: coefficient error 7.4e-10, pair error 2.2e-13, #T=13
+  l= 41 ord chi= 8: coefficient error 1.1e-09, pair error 1.7e-13, #T=19
+  l= 97 ord chi=32: coefficient error 1.8e-07, pair error 3.5e-13, #T=47
+  l= 13 ord chi= 3: coefficient error 1.9e-11, pair error 3.3e-14, #T=5
+  l= 37 ord chi= 9: coefficient error 2.1e-09, pair error 9.7e-14, #T=17
+all extra checks passed

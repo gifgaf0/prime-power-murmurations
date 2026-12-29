@@ -1,0 +1,9 @@
+(1) Lemmas 1-2 checked
+(2) B(l^n;.) vanishes exactly where Lemma 3 says (j=3); B(9;.) != 0
+(3) Theorem C checked: j=3 at l=2,3,5,7,13; j=2 at 3,5; j=5 at 2,5,11; all t in a period
+(4) B(c1c2;u) = B(c1;u/c2) B(c2;u/c1) checked
+(5) Proposition (twist) checked: formula at l=7..43 (l=1 mod 3), constant 1/(l-1) at l=2 mod 3
+(6) E_l(t) = 1 - (a_l l + 1)/((l^2-1)(l-1)) for l not | 6t; (1-l^-2)^-1 for l | t; E_2(0)=1.333333, E_3(0)=1.125000
+(7) bump on [8,10]: Lambda_3 = +0.9225596   (paper +0.9225596; diff -4.2e-08; |J(T)|/J(0) ~ 3e-08)
+(7) bump on [0.6,1.5]: Lambda_3 = +1.2132609   (paper +1.2132609; diff -2.8e-08; |J(T)|/J(0) ~ 7e-10)
+ALL OK

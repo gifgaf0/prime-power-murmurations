@@ -1,0 +1,13 @@
+import OddPowerMurmurations.GaussGeneral
+import OddPowerMurmurations.GlobalOdd
+import OddPowerMurmurations.SecondMomentOdd
+import OddPowerMurmurations.Lemma10Odd
+import OddPowerMurmurations.TheoremBOdd
+import OddPowerMurmurations.PerPrimeOdd
+import OddPowerMurmurations.AveragedSeriesOdd
+import OddPowerMurmurations.ReductionsOdd
+import OddPowerMurmurations.PrimeAverageOdd
+import OddPowerMurmurations.FiniteKOdd
+import OddPowerMurmurations.TheoremAOdd
+import OddPowerMurmurations.ExponentsOdd
+import OddPowerMurmurations.RateOdd

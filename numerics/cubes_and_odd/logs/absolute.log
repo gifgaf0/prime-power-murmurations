@@ -1,0 +1,3 @@
+l=7: E(l^v s) by v = [1.020833333, 1.020833333, 1.020833333] stable=[True, True, True]  max |w(u) - pred*B2(u)| = 1.73e-16  (scale of w ~ 3.3e-02)
+l=13: E(l^v s) by v = [1.005952381, 1.005952381] stable=[True, True]  max |w(u) - pred*B2(u)| = 9.68e-16  (scale of w ~ 9.5e-03)
+l=19: E(l^v s) by v = [1.002777778, 1.002777778] stable=[True, True]  max |w(u) - pred*B2(u)| = 1.44e-15  (scale of w ~ 4.4e-03)

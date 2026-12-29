@@ -7,15 +7,13 @@ Mathlib 64fa0ec): the folder `EvenPowerMurmurations/`, `EvenPowerMurmurations.le
     lake build EvenPowerMurmurations
     lake env lean AxiomsEven.lean > axioms_even.log
 
-**Status: all 8 files compile** (`TZero`, `CyclotomicParity`, `PrimeSeparation`, `ExactValues`,
-`TopLevel`, `Separation`, `SecondMomentEven`, `CurveFour`), with no errors or warnings, and all
-**77 declarations** listed in `AxiomsEven.lean` depend only on `propext`, `Classical.choice` and
-`Quot.sound` (no `sorryAx`). Local fixes from each build have been mirrored here.
+**Status: all 10 files compile** (`TZero`, `CyclotomicParity`, `PrimeSeparation`, `ExactValues`,
+`TopLevel`, `Separation`, `SecondMomentEven`, `CurveFour`, `GcdCollapse`, `PiOverFour`), and all
+**87 declarations** listed in `AxiomsEven.lean` depend only on `propext`, `Classical.choice` and
+`Quot.sound` (no `sorryAx`).
 
 What stays outside this layer: the analytic pipeline (the odd-powers library's explicit-formula
-hypotheses `PrimeSumsGRH` and `TruncationGRH` are kept as explicit hypotheses), the transfer of the
-ordered limit `Σ_{c≤C} W(c, 0) → π/4` from the prime-square formalization (not in this archive),
-the top levels `ℓⁿ`, `n ≥ 3` (Kloosterman sums mod `ℓⁿ`), the sharp `2`-adic root count, and the
+hypotheses `PrimeSumsGRH` and `TruncationGRH` are kept as explicit hypotheses), the top levels `ℓⁿ`, `n ≥ 3` (Kloosterman sums mod `ℓⁿ`), the sharp `2`-adic root count, and the
 `2`-isogeny between `y² = x³ − 4t²x` and `y² = x³ + 16t²x`.
 
 ## Step 1 (compiled)
@@ -108,3 +106,9 @@ With `Bsum_vanish_general`, the `ℓ`-part of the support of `ν_j` stops exactl
 uses this model, `y² = x³ − 4t²x`. It is `2`-isogenous to `y² = x³ + 16t²x` (equal point counts; not
 formalized, checked numerically for `ℓ ≤ 53`).
 
+## GcdCollapse and PiOverFour (10 declarations, compiled)
+
+| Lean name | Content |
+|---|---|
+| `pow_eq_one_iff_gcd`, `exists_pow_eq_of_gcd`, `card_fibre_eq_card_ker`, `card_pow_eq_gcd`, `card_pow_units`, `card_pow_eq_gcd_zmod`, `card_curve_gcd`, `even_gcd_iff` | Proposition 6.2: fibre counts, affine point counts, and parity equivalence for `d = gcd(j, ℓ - 1)` |
+| `Wj_two_zero_eq_wA`, `tendsto_sum_Wj_even_zero` | Proposition 5.1: self-contained ordered limit `Σ_{c≤C} W^{(2m)}(c, 0) → π/4` for every `m ≥ 1` |

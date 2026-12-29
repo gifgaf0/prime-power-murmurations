@@ -1,0 +1,27 @@
+(1) max|B(l^n;u)| by level  (prediction: 0 for n >= e+2, l odd;  n >= e+3, l = 2 and j even)
+   l=3 j=3 e=1: n=1:0.5  n=2:2.8  n=3:2.6e-15  n=4:6.5e-15  n=5:1e-14
+   l=3 j=9 e=2: n=1:0.5  n=2:2.8  n=3:5.2  n=4:7.1e-15  n=5:1.3e-14
+   l=5 j=5 e=1: n=1:0.25  n=2:4.1  n=3:3.4e-15
+   l=2 j=2 e=1: n=1:1  n=2:2  n=3:2.4e-16  n=4:5e-16  n=5:1.1e-15  n=6:1.1e-15
+   l=2 j=4 e=2: n=1:1  n=2:2  n=3:2.4e-16  n=4:5.7  n=5:2.2e-15  n=6:2.1e-15  n=7:4.6e-15
+   l=2 j=3 e=0: n=1:1  n=2:1.2e-16  n=3:1.7e-16  n=4:3.4e-16  n=5:8.4e-16
+   l=7 j=7 e=1: n=1:0.17  n=2:5.2
+   l=3 j=6 e=1: n=1:1  n=2:5.6  n=3:3.9e-15  n=4:7.7e-15  n=5:1.1e-14
+(2) nu_t(l^i) constant for i >= e+1 (odd l) / e+2 (l=2, j even)
+   l=3 j=3: stable from i=2 up to i=5: ok
+   l=2 j=2: stable from i=3 up to i=7: ok
+   l=2 j=4: stable from i=4 up to i=8: ok
+   l=5 j=5: stable from i=2 up to i=3: ok
+   l=3 j=9: stable from i=3 up to i=5: ok
+(3) t = 0, j = 3
+   nu_0(l)=1 and E_l(0)=(1-l^-2)^-1 for 5<=l<=31: ok;  E_2(0)=4/3, E_3(0)=9/8
+   so f_3(0) = E_2(0) E_3(0) (1-1/4)(1-1/9) zeta(2) = 1.6449340668  (absolutely convergent)
+(4) l | t, l >= 5: R_1(t) = 1
+   ok
+(5) R_1(t) = -(a_l l + 1)/(l-1) for l not | 6t; B(l;u) constant in u iff l = 2 mod 3
+   ok
+(6) prod_{l in {2,3,5,7}} E_l(t) = sum_{c | 4*9*5*7} W(c,t), W computed directly at composite c
+   max |difference| over 29 values of t (incl. t=0): 4.4e-16
+(7) E_l(t) * L_l(E_t,2) - 1, scaled by l^(5/2)  (bounded => f_3(t) = (abs. conv. product) / L(E_t,2))
+   max over 5<=l<400, t in {1,2,5,7}: 2.568
+ALL OK

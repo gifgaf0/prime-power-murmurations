@@ -1,0 +1,2 @@
+max |Tr(T_{p^3}) formula - PARI| over k = 12..42, p = 2, 3, 5, 7: 0
+t^2 = 4p^3 has no solution since p^3 is not a square: no H(0) term

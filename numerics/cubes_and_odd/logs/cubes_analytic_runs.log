@@ -1,0 +1,42 @@
+# Runs for Theorems A3 and B3 (2026-11-10). Bump Phi = exp(-1/(1-z^2)) on the stated interval, theta = 0.9.
+## trace_p3.py
+max |Tr(T_{p^3}) formula - PARI| over k = 12..42, p = 2, 3, 5, 7: 0
+## analytic_check.py prop1   (K = 2000)
+p=59: direct +0.460234900667  Prop 1' +0.460234900667
+p=61: direct -0.336673130791  Prop 1' -0.336673130791
+max |difference|: 1.54e-13
+## poisson.py
+[8,10]: t-side Lambda = 0.922559581  (|t| <= 4684, 62s)
+   point masses, c <= C: C=1000: 0.9223957  C=3000: 0.9218717  C=10000: 0.9224536  C=30000: 0.9225322  C=60000: 0.9225469 (20s)
+[0.6,1.5]: t-side Lambda = 1.213260858  (|t| <= 590, 25s)
+   point masses, c <= C: C=1000: 1.2132422  C=3000: 1.2132528  C=10000: 1.2132211  C=30000: 1.2132511  C=60000: 1.2132584 (61s)
+## mean_check.py (687 primes in [3000, 9000])
+t=0: mean 1.6354 +- 0.0338  f3 1.6449  z -0.28 | t=1: 0.5745 +- 0.0072 vs 0.5753 | t=2: 1.4779 +- 0.0275 vs 1.4832
+t=3: 0.6351 +- 0.0103 vs 0.6346 | t=5: 0.6200 +- 0.0072 vs 0.6192 | t=6: 1.5887 +- 0.0329 vs 1.5964
+t=7: 0.7722 +- 0.0128 vs 0.7646 | t=12: 1.6352 +- 0.0341 vs 1.6312 | t=30: 1.8489 +- 0.0375 vs 1.8526
+## analytic_check.py table (main-term column superseded by the corrected run below)
+K, primes, M3(K), A3(K), M-A +- se (z), main term, A - main, kappa
+   10000    3 +0.1545 +0.0951 +0.0593 +- 0.2874 (+0.2) +0.2311 -0.1360 kappa=2.50  [39s]
+   30000    5 -0.3445 +0.1090 -0.4535 +- 0.2945 (-1.5) +0.2518 -0.1428 kappa=2.24  [11s]
+  100000    9 +0.1683 +0.1231 +0.0452 +- 0.1961 (+0.2) +0.2732 -0.1502 kappa=1.99  [21s]
+  300000   16 -0.0436 +0.1369 -0.1804 +- 0.1742 (-1.0) +0.3094 -0.1726 kappa=1.78  [44s]
+ 1000000   33 +0.2209 +0.1640 +0.0570 +- 0.1175 (+0.5) +0.3726 -0.2086 kappa=1.58  [125s]
+ 3000000   64 +0.2412 +0.2046 +0.0366 +- 0.1092 (+0.3) +0.4614 -0.2568 kappa=1.41  [364s]
+## corrected main terms (J(0) normalization fixed)
+K=10000: kappa=2.502  main term +0.10260
+K=30000: kappa=2.241  main term +0.11178
+K=100000: kappa=1.987  main term +0.12131
+K=300000: kappa=1.780  main term +0.13738
+K=1000000: kappa=1.578  main term +0.16541
+K=3000000: kappa=1.414  main term +0.20485
+kappa=0.1: main term +0.909296118
+kappa=0.03: main term +0.921396914
+kappa=0.01: main term +0.922430926
+kappa=0.003: main term +0.922548016
+kappa=0.0: main term +0.922559581
+
+# Note (updated 2026-11-10): the theta = 0.9 table above lies outside 11/12 < theta (October averaged lemma)
+# but inside the current range 8/9 < theta < 1 (v10 Lemmas 7'-8'). Its M3, A3 and M-A columns stand; use the
+# corrected main terms listed below it, not its own main-term column. See also analytic_table_095.log.
+# Superseded for the theta = 0.9 rows (2026-11-10): rerun with the fixed code in analytic_table_090.log.
+# The error bars above used the unweighted-mean residual centring; z at K <= 3e4 (3 and 5 primes) is meaningless.

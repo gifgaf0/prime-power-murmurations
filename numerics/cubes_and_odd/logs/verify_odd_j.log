@@ -1,0 +1,46 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+============================================================================== 
+PART 1  Proposition 4 (j = l prime: the level l^2)
+B^(5)(25;u) vs (5/2)(cos(4 pi u/25)+cos(22 pi u/25)), all 20 units: max err 2.79e-14
+   values: [np.float64(-4.0738467277), np.float64(-0.9074719301), np.float64(-0.1336745146), np.float64(1.9530046164), np.float64(3.161988556)]
+max |B^(5)(125;u)| = 3.47e-15
+j=l=3: Teichmuller formula B(l^2;u) = l/(l-1) sum_H cos(4 pi r u/l^2): max err 7.33e-15; max|B(l^3)| 2.7e-15
+j=l=5: Teichmuller formula B(l^2;u) = l/(l-1) sum_H cos(4 pi r u/l^2): max err 2.58e-14; max|B(l^3)| 3.5e-15
+j=l=7: Teichmuller formula B(l^2;u) = l/(l-1) sum_H cos(4 pi r u/l^2): max err 8.62e-14; max|B(l^3)| 1.8e-14
+============================================================================== 
+PART 2  Proposition 5 (Gauss-sum formula at primes l not dividing 2j)
+j=5, l<=71: max err 5.2e-14; B = 1/(l-1) exactly when d = 1; non-constant at (l,d) = [(11, 5), (31, 5), (41, 5), (61, 5), (71, 5)]
+j=7, l<=71: max err 9.0e-14; B = 1/(l-1) exactly when d = 1; non-constant at (l,d) = [(29, 7), (43, 7), (71, 7)]
+j=9, l<=73: max err 1.3e-13; B = 1/(l-1) exactly when d = 1; non-constant at (l,d) = [(7, 3), (13, 3), (19, 9), (31, 3), (37, 9), (43, 3), (61, 3), (67, 3), (73, 9)]
+============================================================================== 
+PART 3  Theorem D for j = 5 and the genus-2 curve C_t: Y^2 = X^5 + 256 t^2
+E_l(t) [N_q definition] vs 1-(a l+1)/((l^2-1)(l-1)): 421 pairs, 7<=l<=47, max err 3.3e-16
+a_l brute force == PARI hyperellcharpoly: 421 pairs;  a_l = 0 for l != 1 mod 5: True;  E_l(t) = (1-l^-2)^-1 for l | t: 11 pairs
+nu_0^(j)(l^i) = 1 for j in {1,3,5,7,9}, l in {2,3,5,7,11}, i<=4/3/2: failures []  (so E_l(0) = (1-l^-2)^-1 and f_j(0) = zeta(2))
+Lemma 3, j=5: max|B(q;.)| = {4: 1.22e-16, 8: 1.22e-16, 9: 8.01e-16, 27: 1.82e-15, 49: 6.24e-15, 121: 2.04e-15, 125: 3.47e-15}
+Lemma 3, j=7: max|B(q;.)| = {4: 1.22e-16, 9: 8.01e-16, 49: 5.24, 343: 1.77e-14}
+Lemma 3, j=9: max|B(q;.)| = {4: 1.22e-16, 27: 5.19, 81: 7.15e-15, 243: 1.27e-14, 49: 7.25e-15}
+============================================================================== 
+PART 4  Theorem B for j = 5
+Jacobi-sum a_l table: 37188 primes l = 1 mod 10 up to 2000000; matches brute counts on 1459 pairs; max |a|/sqrt(l) = 3.9984
+f_5(0) = 1.6449340668 (zeta(2) = 1.6449340668);  f_5(1..6) = [0.6153956 1.2443709 0.7473761 1.3563909 0.6075293 1.3766502]
+max_t |f_5 at P=2e6 - f_5 at P=1e6| = 7.9e-07
+[8,10]: J_5(0) = 0.076664642257;  t-series Lambda_5 = 0.880120278  (P=1e6: 0.880120338; |t|<=3000: 0.880120277)
+[0.6,1.5]: J_5(0) = 0.196403818281;  t-series Lambda_5 = 1.170735454  (P=1e6: 1.170735413; |t|<=500: 1.170735454)
+FFT B tables vs definition at l = 11, 31, 41: max diff 3.9e-15
+
+bump           t-series     c<=1000     c<=3000    c<=10000    c<=30000    c<=60000
+[8,10]       +0.8801203  +0.8785937  +0.8798162  +0.8800812  +0.8800936  +0.8801146
+[0.6,1.5]    +1.1707355  +1.1701171  +1.1706193  +1.1707547  +1.1707267  +1.1707332
+j=1,2,3 for comparison (quoted from murmurations_squares v10 and murmurations_cubes, not recomputed):
+  [8,10]:    primes +0.859, prime squares -1.708, prime cubes +0.9225596
+  [0.6,1.5]: primes +1.145, prime squares +1.104, prime cubes +1.2132609
+============================================================================== 
+PART 5  Lemma 6 (trace formula for T_{p^5}) and Lemma 8 (second moment)
+Tr_k(p^5) Eichler-Selberg vs PARI mftraceform, k=12..36, p=2,3,5: 39 cases, exact mismatches []
+  (normalized: divisor term -(p^{-5(k-1)/2} + p^{-3(k-1)/2} + p^{-(k-1)/2}), no H(0) term)
+j=5: Q(q) <= 2 j^omega(q) tau(q) q for every t mod 2q, q<=120 and prime powers to 729; max Q/bound = 0.500
+j=7: Q(q) <= 2 j^omega(q) tau(q) q for every t mod 2q, q<=120 and prime powers to 729; max Q/bound = 0.500
+j=9: Q(q) <= 2 j^omega(q) tau(q) q for every t mod 2q, q<=120 and prime powers to 729; max Q/bound = 0.500
+
+all checks passed, 128 s

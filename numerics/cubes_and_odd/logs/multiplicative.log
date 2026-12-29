@@ -1,0 +1,25 @@
+A. B(c1c2; u) vs B(c1; u c2bar) B(c2; u c1bar), directly computed
+   c = 5*7: max error 1.8e-15   (max |B(c)| = 0.537)
+   c = 7*13: max error 6.7e-15   (max |B(c)| = 4.179)
+   c = 4*7: max error 2.0e-15   (max |B(c)| = 0.000)
+   c = 8*13: max error 1.6e-15   (max |B(c)| = 0.000)
+   c = 9*7: max error 5.4e-15   (max |B(c)| = 6.055)
+   c = 3*13: max error 1.9e-15   (max |B(c)| = 0.973)
+   c = 7*19: max error 1.5e-14   (max |B(c)| = 4.249)
+   c = 13*31: max error 1.9e-14   (max |B(c)| = 3.836)
+   c = 27*4: max error 5.1e-15   (max |B(c)| = 0.000)
+
+B. trace side: nu_t(q1 q2) vs nu_t(q1) nu_t(q2), directly from the definition
+   q = 5*7: max error over t = 0..59: 0.0e+00
+   q = 7*13: max error over t = 0..59: 0.0e+00
+   q = 4*7: max error over t = 0..59: 0.0e+00
+   q = 9*7: max error over t = 0..59: 0.0e+00
+   q = 8*13: max error over t = 0..59: 0.0e+00
+   q = 49*4: max error over t = 0..59: 0.0e+00
+
+C. end to end, l in {5, 7, 13}:  prod E_l(t)  vs  sum_{c | 455} W(c, t), W at c = 455 direct
+   max |difference| over 33 values of t: 5.6e-16
+
+D. the primes 3 and 2: E_l(t) vs sum_n W(l^n, t), n <= N
+   l=3: max |E - sum| = 2.2e-16;  t, E, sum for t = 1..8: [(1, 0.875, np.float64(0.875)), (2, 1.0625, np.float64(1.0625)), (3, 1.125, np.float64(1.125)), (4, 0.875, np.float64(0.875)), (5, 0.875, np.float64(0.875)), (6, 1.125, np.float64(1.125)), (7, 1.0625, np.float64(1.0625)), (8, 0.875, np.float64(0.875))]
+   l=2: max |E - sum| = 0.0e+00;  t, E, sum for t = 1..8: [(1, 0.66667, np.float64(0.66667)), (2, 1.33333, np.float64(1.33333)), (3, 0.66667, np.float64(0.66667)), (4, 1.33333, np.float64(1.33333)), (5, 0.66667, np.float64(0.66667)), (6, 1.33333, np.float64(1.33333)), (7, 0.66667, np.float64(0.66667)), (8, 1.33333, np.float64(1.33333))]

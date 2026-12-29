@@ -1,0 +1,83 @@
+PARI stack size set to 1073741824 bytes, maximum size set to 1073741824
+PARI (2, 19, 1)  numpy 2.5.3  python 3.13.18
+
+=== A1  Tr_k(P^2): Eichler-Selberg (exact) vs Hecke matrices vs mftraceform ===
+  PASS  Tr_k(P^2) exact agreement in 174 cases (P in {2,3,5,7,11,13}, k = 4..60 even, incl. dim 0)
+  PASS  normalized Lemma 1: Tr_k(P^2)/P^(k-1) = -(1/2P) sum H U_{k-2} + (k-1)/(12P) - 1/2 - P^(1-k)   (max err 5.6e-14)
+
+=== A2  t = 0 term, Zagier L(1,Delta), cancellation identity ===
+  PASS  H(4P^2) = (P + 1 - chi_{-4}(P))/2 for the 199 odd primes P < 1225
+  PASS  U_{k-2}(0) = -(-1)^delta for k = 2 delta mod 4 (k = 4..398)
+  PASS  Zagier H(4P^2-t^2) = sqrt(4P^2-t^2)/pi * L(1,t^2-4P^2), L from PARI lfun x B_f(1): 626 (P,t) pairs, max rel err 3.8e-16
+  PASS  cancellation H U_{k-2}/(2P) = (1/pi) L(1,Delta) sin((k-1)alpha_t), k in {12,30,102,1002}: max err 4.4e-16
+
+=== A3  explicit bounds used in the proof ===
+  PASS  |L(1,Delta)| <= (2+log|D0|)(1+log f)^2 for all 14444 (P,t), P in {101,499,1009,2003}: max ratio 0.153
+        (max L(1,Delta)/(log P)^3 over the same set: 0.031)
+  PASS  sum_{0<|t|<2P} 1/|sin 2 alpha_t| <= (4/sqrt3) P (3 + log P), odd primes P < 2750: max ratio 0.783
+
+=== A4  T_C(P^2) and R_{>=2}/(M_C C^{1/2}) ===
+  PASS  window sum T_C(9) (K=60,H=30): closed form 24.7226533023, direct 24.7226533023, exact 24.7226533023
+  PASS  window sum T_C(25) (K=60,H=30): closed form 10.6753903808, direct 10.6753903808, exact 10.6753903808
+  PASS  window sum T_C(49) (K=60,H=30): closed form 9.9040694201, direct 9.9040694201, exact 9.9040694201
+  PASS  window sum T_C(27) (K=60,H=30): closed form 8.3756748981, direct 8.3756748981, exact 8.3756748981
+  PASS  window sum T_C(32) (K=60,H=30): closed form 7.7990284220, direct 7.7990284220, exact 7.7990284220
+  PASS  window sum T_C(121) (K=60,H=30): closed form -0.0110531710, direct -0.0110531710, exact -0.0110531710
+
+  E = [1,2], H = floor(K^0.90), C = ((K-1)/4pi)^2
+       K  d     H       M_C         C |     R2/MvC   R>=3/MvC   R>=2/MvC | K*R2/MvC K^1/3*R3 | max|TC|/ triv m>=3
+                                      |                                  |                   | (H+Plog4)     /MvC
+     200  0   117       964       251 |  1.480e-02  6.097e-03  2.090e-02 |    2.960    0.036 |   0.0341   0.8855
+     200  1   117       918       251 |  3.456e-03 -3.343e-03  1.132e-04 |    0.691   -0.020 |   0.0108   0.8855
+     300  0   169      2097       566 |  8.161e-03  4.654e-03  1.282e-02 |    2.448    0.031 |   0.0152   0.9819
+     300  1   169      2030       566 | -1.066e-04  2.780e-04  1.714e-04 |   -0.032    0.002 |   0.0010   0.9819
+     500  0   268      5580      1577 |  6.641e-03  3.247e-03  9.888e-03 |    3.321    0.026 |   0.0137   1.1774
+     500  1   268      5472      1577 |  9.291e-04 -2.368e-03 -1.439e-03 |    0.465   -0.019 |   0.0044   1.1774
+    1000  0   501     20833      6320 |  3.555e-03  7.795e-04  4.335e-03 |    3.555    0.008 |   0.0057   0.5524
+    1000  1   501     20625      6320 | -1.967e-04 -6.634e-04 -8.600e-04 |   -0.197   -0.007 |   0.0020   0.5524
+    2000  0   935     77678     25305 |  1.630e-03  1.657e-04  1.795e-03 |    3.260    0.002 |   0.0029   0.2367
+    2000  1   935     77610     25305 |  3.438e-05 -6.966e-05 -3.528e-05 |    0.069   -0.001 |   0.0016   0.2367
+    3000  0  1347    168026     56955 |  1.216e-03  2.063e-04  1.422e-03 |    3.648    0.003 |   0.0022   0.4031
+    3000  1  1347    167938     56955 |  2.190e-05 -1.445e-04 -1.226e-04 |    0.066   -0.002 |   0.0013   0.4031
+    5000  0  2133    444228    158251 |  6.958e-04  8.205e-05  7.779e-04 |    3.479    0.001 |   0.0015   0.2664
+    5000  1  2133    443278    158251 | -8.293e-06 -6.991e-05 -7.821e-05 |   -0.041   -0.001 |   0.0009   0.2664
+    7000  0  2887    841269    310207 |  5.704e-04  4.800e-05  6.184e-04 |    3.993    0.001 |   0.0014   0.2287
+    7000  1  2887    841130    310207 |  4.883e-08 -3.995e-05 -3.990e-05 |    0.000   -0.001 |   0.0006   0.2287
+   10000  0  3981   1658503    633131 |  3.921e-04  3.569e-05  4.278e-04 |    3.921    0.001 |   0.0011   0.1961
+   10000  1  3981   1656675    633131 | -6.049e-06 -2.636e-05 -3.241e-05 |   -0.060   -0.001 |   0.0004   0.1961
+  PASS  Dirichlet-kernel step |sum_r sin((k0-1+4r)alpha_t)| <= min(M, 1/|sin 2alpha_t|) for every (K, delta, P, t) above
+  PASS  |T_C(P^2)| < H + P log^4 P for every P^2/C in E, every K and delta (max ratio 0.0341)
+  PASS  |R_{>=2}|/(M_C C^{1/2}) < 0.05 for all K >= 1000 (max 4.33e-03 at K=10^4: 4.28e-04)
+
+=== B  TraceFormulaPj at n = p^j, j odd ===
+  PASS  j=3: exact Eichler-Selberg = Hecke-matrix trace = mftraceform coefficient, 76 cases (p in [2, 3, 5, 7], k = 4..40 even)
+  PASS  j=3: normalized TraceFormulaPj RHS (Chebyshev U by recurrence, p^j < 4000) matches, max rel err 1.4e-14
+  PASS  j=5: exact Eichler-Selberg = Hecke-matrix trace = mftraceform coefficient, 57 cases (p in [2, 3, 5], k = 4..40 even)
+  PASS  j=5: normalized TraceFormulaPj RHS (Chebyshev U by recurrence, p^j < 4000) matches, max rel err 2.1e-14
+  PASS  j=7: exact Eichler-Selberg = Hecke-matrix trace = mftraceform coefficient, 57 cases (p in [2, 3, 5], k = 4..40 even)
+  PASS  j=7: normalized TraceFormulaPj RHS (Chebyshev U by recurrence, p^j < 4000) matches, max rel err 1.9e-14
+  PASS  k = 2 is excluded in TraceFormulaPj: the formula gives -15 at (k,n) = (2,8) although S_2(1) = 0
+
+=== C  Parseval / sign checks for B^{(j)}(c;u) ===
+  Proof 3 (Teichmuller, c = l^2, j = l):
+  PASS  l= 3: sum_units B^(l)(l^2;u)^2 = 27.000000 (l^3 = 27), sum_units B = -2.6e-15, min_u B = -2.8191
+  PASS  l= 5: sum_units B^(l)(l^2;u)^2 = 125.000000 (l^3 = 125), sum_units B = -3.7e-15, min_u B = -4.0738
+  PASS  l= 7: sum_units B^(l)(l^2;u)^2 = 343.000000 (l^3 = 343), sum_units B = -2.2e-13, min_u B = -3.2157
+  PASS  l=11: sum_units B^(l)(l^2;u)^2 = 1331.000000 (l^3 = 1331), sum_units B = -1.0e-13, min_u B = -7.0976
+  PASS  l=13: sum_units B^(l)(l^2;u)^2 = 2197.000000 (l^3 = 2197), sum_units B = -1.1e-12, min_u B = -5.2138
+  PASS  l=3: B^(j)(l^2;u) = 0 for all units u, j in [1, 5, 7, 11] (max |B| 6.7e-16)
+        but j = 9 (divisible by l) has max_u |B^(j)(9;u)| = 2.8191  (not zero, as noted in the audit)
+  PASS  l=5: B^(j)(l^2;u) = 0 for all units u, j in [1, 3, 7, 11] (max |B| 4.4e-16)
+        but j = 15 (divisible by l) has max_u |B^(j)(25;u)| = 4.0738  (not zero, as noted in the audit)
+  PASS  l=7: B^(j)(l^2;u) = 0 for all units u, j in [1, 3, 5, 11] (max |B| 7.2e-15)
+        but j = 21 (divisible by l) has max_u |B^(j)(49;u)| = 6.9856  (not zero, as noted in the audit)
+  Proof 2 (prime level l, j odd, d = gcd(j, l-1)):
+  PASS  sum_units y_u = l-1 and sum_units (y_u-1)^2 = (l-1)(d-1)l^2 for j in {3,5,7}, primes 3 <= l <= 61, l != j (48 cases)
+  PASS  min_u B^(j)(l;u) < 0 whenever d > 1, and y_u = 1 identically when d = 1 (same cases)
+  Witnesses B^(j)(c;m0) and T_j(c;m0) = B c^2 Gtc(c)/zeta(2):
+  PASS  j=3 (c,m0)=(7,2): B = -2.147948, T_j = -1.333000, min_u B^(j)(7;u) = -2.147948
+  PASS  j=3 (c,m0)=(9,2): B = -2.819078, T_j = -1.928018, min_u B^(j)(9;u) = -2.819078
+  PASS  j=5 (c,m0)=(11,4): B = -2.607501, T_j = -1.598380, min_u B^(j)(11;u) = -2.607501
+  PASS  j=5 (c,m0)=(25,6): B = -4.073847, T_j = -2.579794, min_u B^(j)(25;u) = -4.073847
+
+0 failure(s).  total time 34.3 s

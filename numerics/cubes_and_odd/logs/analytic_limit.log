@@ -1,0 +1,6 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+kappa=0.1: main term +2.047992752
+kappa=0.03: main term +2.075247178
+kappa=0.01: main term +2.077576067
+kappa=0.003: main term +2.077839786
+kappa=0.0: main term +2.077865833

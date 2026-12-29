@@ -1,0 +1,34 @@
+1. nu^(3)_t(l) vs CM-curve formula (l - 2 - a_l)/(l - 1), E_t: Y^2 = X^3 + 16 t^2
+   max deviation over 9 primes, all t: 0
+
+2. Does E_l(t) depend on t only through v_l(t)?  (squares: yes)
+   l= 5 (l mod 3 = 2): distinct E_l(t) over units t: [0.989583333]
+   l=11 (l mod 3 = 2): distinct E_l(t) over units t: [0.999166667]
+   l= 7 (l mod 3 = 1): distinct E_l(t) over units t: [0.875, 1.020833333, 1.09375]
+   l=13 (l mod 3 = 1): distinct E_l(t) over units t: [0.967261905, 0.986607143, 1.044642857]
+   l=2: E_l(t) for t=1..9: [0.666667, 1.333333, 0.666667, 1.333333, 0.666667, 1.333333, 0.666667, 1.333333, 0.666667]
+   l=3: E_l(t) for t=1..9: [0.875, 1.0625, 1.125, 0.875, 0.875, 1.125, 1.0625, 0.875, 1.125]
+
+3. A3(l) vs Gauss sums: (1 + g(chi)^2 + g(chibar)^2)/(l - 1) for l = 1 mod 3, 1/(l-1) for l = 2 mod 3
+   l= 5: A3 = +0.250000-5.2e-16i   pred = +0.250000
+   l=11: A3 = +0.100000-6.1e-16i   pred = +0.100000
+   l=17: A3 = +0.062500-1.7e-15i   pred = +0.062500
+   l= 7: A3 = +1.579417-1.1e-15i   pred = +1.579417
+   l=13: A3 = -1.806793+4.3e-15i   pred = -1.806793
+   l=19: A3 = -1.660801+5.1e-15i   pred = -1.660801
+   l=31: A3 = +1.469855-6.4e-17i   pred = +1.469855
+   l=37: A3 = -1.472049-1.3e-14i   pred = -1.472049
+
+4. Lemma 8(b) form with Ramanujan sums, j = 3:  E_l(t) vs sum_n G3(l^n) c_{l^n}(t)
+   l= 5 t= 1: trace side 0.98958333   Ramanujan side 0.98958333   diff +2.2e-16
+   l= 5 t= 2: trace side 0.98958333   Ramanujan side 0.98958333   diff +2.2e-16
+   l= 5 t= 3: trace side 0.98958333   Ramanujan side 0.98958333   diff +2.2e-16
+   l= 5 t= 5: trace side 1.04166667   Ramanujan side 1.04166667   diff +2.2e-16
+   l= 7 t= 1: trace side 1.02083333   Ramanujan side 0.96709548   diff +5.4e-02
+   l= 7 t= 2: trace side 1.09375000   Ramanujan side 0.96709548   diff +1.3e-01
+   l= 7 t= 3: trace side 0.87500000   Ramanujan side 0.96709548   diff -9.2e-02
+   l= 7 t= 7: trace side 1.02083333   Ramanujan side 1.19742710   diff -1.8e-01
+   l=13 t= 1: trace side 0.96726190   Ramanujan side 1.01075472   diff -4.3e-02
+   l=13 t= 2: trace side 0.98660714   Ramanujan side 1.01075472   diff -2.4e-02
+   l=13 t= 3: trace side 0.98660714   Ramanujan side 1.01075472   diff -2.4e-02
+   l=13 t=13: trace side 1.00595238   Ramanujan side 0.87094338   diff +1.4e-01

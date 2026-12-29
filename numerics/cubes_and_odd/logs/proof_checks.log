@@ -1,0 +1,25 @@
+1. nu via alpha(t - alpha) = b^j
+   max error: 0
+2. Fourier formula for nu_t(l^i)
+   max error: 1.865174681370263e-14
+3. B(l^n) at n >= 2
+   j=3 c=  4 (l | j: False): max|B| = 1.2e-16
+   j=3 c=  8 (l | j: False): max|B| = 1.7e-16
+   j=3 c= 16 (l | j: False): max|B| = 3.4e-16
+   j=3 c= 25 (l | j: False): max|B| = 3.5e-16
+   j=3 c= 49 (l | j: False): max|B| = 7.3e-15
+   j=3 c=121 (l | j: False): max|B| = 8.5e-16
+   j=3 c=  9 (l | j: True): max|B| = 2.8e+00
+   j=3 c= 27 (l | j: True): max|B| = 2.6e-15
+   j=3 c=125 (l | j: False): max|B| = 2.3e-15
+   j=5 c=  4 (l | j: False): max|B| = 1.2e-16
+   j=5 c=  8 (l | j: False): max|B| = 1.7e-16
+   j=5 c= 16 (l | j: False): max|B| = 3.4e-16
+   j=5 c= 25 (l | j: True): max|B| = 4.1e+00
+   j=5 c= 49 (l | j: False): max|B| = 6.1e-15
+   j=5 c=121 (l | j: False): max|B| = 2.3e-15
+   j=5 c=  9 (l | j: False): max|B| = 8.0e-16
+   j=5 c= 27 (l | j: False): max|B| = 1.9e-15
+   j=5 c=125 (l | j: True): max|B| = 3.4e-15
+4. single-prime identity for j = 5
+   max error: 3.191891195797325e-16

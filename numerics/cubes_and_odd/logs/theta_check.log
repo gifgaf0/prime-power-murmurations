@@ -1,0 +1,5 @@
+# theta_check.py (2026-11-10): row reproduction at theta = 0.9, then theta = 0.95 (> 11/12). Bump [8,10].
+K=  100000 theta=0.9: primes   9  M3 +0.1683  A3 +0.1231  M-A +0.0452 +- 0.1961  main +0.12131  A-main +0.0018  kappa 1.987  [48s]
+K=  100000 theta=0.95: primes   9  M3 +0.1700  A3 +0.1080  M-A +0.0620 +- 0.1437  main +0.10170  A-main +0.0063  kappa 3.533  [6s]
+K= 1000000 theta=0.95: primes  33  M3 +0.1303  A3 +0.0822  M-A +0.0481 +- 0.0826  main +0.08384  A-main -0.0016  kappa 3.149  [44s]
+K= 3000000 theta=0.95: primes  64  M3 +0.0820  A3 +0.0849  M-A -0.0029 +- 0.0673  main +0.08527  A-main -0.0004  kappa 2.981  [133s]

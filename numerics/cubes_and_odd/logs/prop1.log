@@ -1,0 +1,5 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Prop 1' against the direct weight sum, K = 2000, theta = 0.9, Phi on [8,10]
+   p=59: direct +0.460234900667  Prop 1' +0.460234900667
+   p=61: direct -0.336673130791  Prop 1' -0.336673130791
+   max |difference|: 1.5371037775935292e-13

@@ -1,0 +1,3 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+[8,10]: t-side Lambda = 0.922559581  (|t| <= 4684, 62s)
+   point masses, c <= C: C=1000: 0.9223957  C=3000: 0.9218717  C=10000: 0.9224536  C=30000: 0.9225322  C=60000: 0.9225469 (20s)

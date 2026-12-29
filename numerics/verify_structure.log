@@ -1,0 +1,13 @@
+1. doubling: 4370 cases, 0 failures
+2. gcd collapse: 8164 cases, 0 failures
+3. Mobius-inverted traces: 0 failures
+4. j = 4 twist of y^2 = x^3 - x: 1562 pairs, 0 failures
+5. j = 6 factors depend on t mod cubes: 0 failures
+6. t =   1: H_4^good = 0.9099; product of factors at odd l | t = 1.0000
+6. t =   2: H_4^good = 0.9643; product of factors at odd l | t = 1.0000
+6. t =   3: H_4^good = 0.9957; product of factors at odd l | t = 0.7500
+6. t =   5: H_4^good = 0.9668; product of factors at odd l | t = 1.2500
+6. t =   6: H_4^good = 0.9269; product of factors at odd l | t = 0.7500
+6. t =  30: H_4^good = 0.9966; product of factors at odd l | t = 0.9375
+6. t = 210: H_4^good = 0.9927; product of factors at odd l | t = 0.8203
+all structure checks passed

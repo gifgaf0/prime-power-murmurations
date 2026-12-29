@@ -1,0 +1,683 @@
+$ unzip -o "$(ls -t /c/Users/matgi/Downloads/odd_powers_step12*.zip | head -1)"
+sha256sum PrimeCubeMurmurations/Rate.lean OddPowerMurmurations/RateOdd.lean
+lake build OddPowerMurmurations
+lake env lean AxiomsOdd.lean
+Archive:  /c/Users/matgi/Downloads/odd_powers_step12 (1).zip
+  inflating: OddPowerMurmurations.lean
+  inflating: OddPowerMurmurations/RateOdd.lean
+  inflating: AxiomsOdd.lean
+  inflating: PrimeCubeMurmurations/Rate.lean
+043b9fa0e9289943bca801c94fd1af7d6422a869f1ce20a357a825f7cc92a19f *PrimeCubeMurmu
+rations/Rate.lean
+af22ccedbb9616fbaa8cc9f5cf4b2962dd010f431939359e05e65d5feb0693ab *OddPowerMurmur
+ations/RateOdd.lean
+⣽ [1525/1559] Running Mathlib.Order.ConditionallyCompletePartialOrder.Defs (+ 4 ⢿ [1713/1777] Running Mathlib.Algebra.BigOperators.Group.Multiset.Defs (+ 8 more
+⣷ [2247/2283] Running Mathlib.Algebra.Order.BigOperators.Group.Multiset (+ 9 mor
+⣯ [2611/2637] Running Mathlib.Algebra.Group.Pointwise.Set.BigOperators (+ 4 more⣽ [2783/2823] Running Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.Datatypes
+⣽ [3423/3475] Running Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs (+ 8 mo
+⣯ [3785/3841] Running Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Defs ⣷ [3995/4033] Running Mathlib.FieldTheory.IntermediateField.Adjoin.Defs (+ 8 mor
+⡿ [4651/4743] Running Mathlib.CategoryTheory.ConcreteCategory.Notation (+ 6 more
+⡿ [4913/5087] Running Mathlib.Topology.Algebra.IsUniformGroup.Constructions (+ 6⢿ [5021/5145] Running Mathlib.RingTheory.UniqueFactorizationDomain.Nat (+ 7 more⣾ [5065/5165] Running Mathlib.Order.ConditionallyCompleteLattice.Group (+ 7 more
+⣟ [5107/5187] Running Mathlib.Order.Interval.Set.OrdConnectedComponent (+ 6 more
+⣻ [5351/5383] Running Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd⣾ [5581/5607] Running Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restri
+⣷ [5683/5723] Running Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs (+ 5
+⣷ [5869/5921] Running Mathlib.Topology.Algebra.Module.Alternating.Basic (+ 5 mor⣯ [5877/5921] Running Mathlib.Topology.Algebra.Module.Multilinear.Topology (+ 3
+⣻ [5911/5965] Running Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invert
+⚠ [5913/5987] Replayed PrimeCubeMurmurations.Imports
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.NumberTheory.Legen
+dreSymbol.AddCharacter` from package `mathlib`, which is designed for use with t
+he module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.RingTheory.ZMod.Un
+itsCyclic` from package `mathlib`, which is designed for use with the module sys
+tem; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.NumberTheory.Gauss
+Sum` from package `mathlib`, which is designed for use with the module system; c
+onsider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.Data.ZMod.Units` f
+rom package `mathlib`, which is designed for use with the module system; conside
+r adding `module` to the start of this file
+⚠ [5914/5987] Ran PrimeCubeMurmurations.Imports:irArts
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.NumberTheory.Legen
+dreSymbol.AddCharacter` from package `mathlib`, which is designed for use with t
+he module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.RingTheory.ZMod.UnitsCyclic` from package `mathlib`, which is designed for use with the module sys
+tem; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.NumberTheory.GaussSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\Imports.lean: imports `Mathlib.Data.ZMod.Units` f
+rom package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⣾ [5941/6007] Running Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Extend
+⡿ [5981/6039] Running Mathlib.Analysis.Calculus.FDeriv.RestrictScalars (+ 7 more
+⣟ [6055/6085] Running Mathlib.Combinatorics.Enumerative.InclusionExclusion (+ 4 ⡿ [6059/6085] Running Mathlib.Combinatorics.Enumerative.InclusionExclusion (+ 3
+⣾ [6143/6219] Running Mathlib.MeasureTheory.OuterMeasure.BorelCantelli (+ 3 more
+⢿ [6165/6273] Running Mathlib.Topology.Separation.CountableSeparatingOn (+ 4 mor⣷ [6199/6329] Running Mathlib.Topology.UniformSpace.CompactConvergence (+ 5 more
+⢿ [6339/6483] Running Mathlib.Analysis.InnerProductSpace.Projection.Minimal (+ 8
+⣻ [6353/6495] Running Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal (+ 7 mor⣟ [6409/6557] Running Mathlib.Topology.FiberBundle.IsHomeomorphicTrivialBundle (
+⡿ [6425/6557] Running Mathlib.Topology.FiberBundle.IsHomeomorphicTrivialBundle (
+⢿ [6443/6565] Running Mathlib.Analysis.SpecialFunctions.Complex.CircleMap (+ 7 m⡿ [6533/6631] Running Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousL
+⚠ [6689/6781] Replayed PrimeCubeMurmurations.Descent
+warning: PrimeCubeMurmurations\Descent.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6690/6781] Ran PrimeCubeMurmurations.Descent:irArts
+warning: PrimeCubeMurmurations\Descent.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consi
+der adding `module` to the start of this file
+⣯ [6703/6789] Running Mathlib.Analysis.Calculus.InverseFunctionTheorem.Approxima⣟ [6709/6805] Running Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt (+ 5 m
+⡿ [6809/6875] Running Mathlib.MeasureTheory.Function.StronglyMeasurable.ENNReal
+⚠ [6911/6969] Replayed PrimeCubeMurmurations.ImportsC
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.Analysis.SpecialF
+unctions.Complex.CircleAddChar` from package `mathlib`, which is designed for us
+e with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module
+ system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.Analysis.Normed.Ring.InfiniteSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.GroupTheory.Coset
+.Card` from package `mathlib`, which is designed for use with the module system;
+ consider adding `module` to the start of this file
+⚠ [6912/6969] Ran PrimeCubeMurmurations.ImportsC:irArts
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.Analysis.SpecialF
+unctions.Complex.CircleAddChar` from package `mathlib`, which is designed for us
+e with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.Analysis.Specific
+Limits.Normed` from package `mathlib`, which is designed for use with the module
+ system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.Analysis.Normed.R
+ing.InfiniteSum` from package `mathlib`, which is designed for use with the modu
+le system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsC.lean: imports `Mathlib.GroupTheory.Coset
+.Card` from package `mathlib`, which is designed for use with the module system;
+ consider adding `module` to the start of this file
+⚠ [6923/6971] Replayed PrimeCubeMurmurations.Gauss
+warning: PrimeCubeMurmurations\Gauss.lean: imports `Mathlib.NumberTheory.MulChar.Lemmas` from package `mathlib`, which is designed for use with the module syste
+m; consider adding `module` to the start of this file
+⚠ [6924/6971] Ran PrimeCubeMurmurations.Gauss:irArts
+warning: PrimeCubeMurmurations\Gauss.lean: imports `Mathlib.NumberTheory.MulChar
+.Lemmas` from package `mathlib`, which is designed for use with the module syste
+m; consider adding `module` to the start of this file
+⣷ [7059/7079] Running Mathlib.Topology.Algebra.Module.Spaces.WeakBilin (+ 3 more
+⣻ [7109/7139] Running Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus
+⣟ [7229/7299] Running Mathlib.MeasureTheory.Function.ContinuousMapDense (+ 4 mor⣾ [7387/7459] Running Mathlib.CategoryTheory.Limits.Shapes.FiniteProducts (+ 7 m
+⣷ [7403/7465] Running Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.ProdCo
+⣯ [7413/7487] Running Mathlib.CategoryTheory.Preadditive.FunctorCategory (+ 7 mo⣟ [7427/7491] Running Mathlib.CategoryTheory.Limits.Constructions.EpiMono (+ 4 m
+⢿ [7447/7517] Running Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels (+
+⣻ [7461/7525] Running Mathlib.CategoryTheory.Limits.Shapes.SplitCoequalizer (+ 9⣽ [7475/7545] Running Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup (+ 7
+⣾ [7487/7545] Running Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup (+ 4
+⣷ [7495/7561] Running Mathlib.CategoryTheory.Limits.Shapes.Opposites.Kernels (+ ⣯ [7507/7577] Running Mathlib.CategoryTheory.Preadditive.Projective.Basic (+ 10 ⣟ [7519/7577] Running Mathlib.CategoryTheory.Preadditive.Injective.Basic (+ 9 mo
+⣻ [7557/7597] Running Mathlib.CategoryTheory.ObjectProperty.ContainsZero (+ 7 mo
+⚠ [7585/7671] Replayed PrimeCubeMurmurations.ImportsD
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.NumberTheory.Eule
+rProduct.DirichletLSeries` from package `mathlib`, which is designed for use wit
+h the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.NumberTheory.LSer
+ies.HurwitzZetaValues` from package `mathlib`, which is designed for use with th
+e module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.Analysis.PSeries`
+ from package `mathlib`, which is designed for use with the module system; consi
+der adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.Analysis.Fourier.
+PoissonSummation` from package `mathlib`, which is designed for use with the mod
+ule system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.Analysis.Distribu
+tion.SchwartzSpace.Fourier` from package `mathlib`, which is designed for use wi
+th the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.MeasureTheory.Int
+egral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7586/7671] Ran PrimeCubeMurmurations.ImportsD:irArts
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.NumberTheory.Eule
+rProduct.DirichletLSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.NumberTheory.LSer
+ies.HurwitzZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.Analysis.PSeries`
+ from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.Analysis.Fourier.
+PoissonSummation` from package `mathlib`, which is designed for use with the mod
+ule system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Fourier` from package `mathlib`, which is designed for use wi
+th the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsD.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with
+ the module system; consider adding `module` to the start of this file
+⣽ [7652/7736] Running Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.⚠ [7660/7736] Replayed PrimeCubeMurmurations.ImportsF
+warning: PrimeCubeMurmurations\ImportsF.lean: imports `Mathlib.Analysis.SpecialF
+unctions.Trigonometric.Chebyshev.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsF.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse` from package `mathlib`, which is designed for us
+e with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsF.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan` from package `mathlib`, which is designed for use with the module system; consider adding `module`to the start of this file
+⚠ [7661/7736] Ran PrimeCubeMurmurations.ImportsF:irArts
+warning: PrimeCubeMurmurations\ImportsF.lean: imports `Mathlib.Analysis.SpecialF
+unctions.Trigonometric.Chebyshev.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this
+file
+warning: PrimeCubeMurmurations\ImportsF.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsF.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan` from package `mathlib`, which is designed for use
+ with the module system; consider adding `module` to the start of this file
+⚠ [7662/7736] Replayed PrimeCubeMurmurations.WeightSum
+warning: PrimeCubeMurmurations/WeightSum.lean:119:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PrimeCubeMurmurations/WeightSum.lean:224:23: This simp argument is unus
+ed:
+  fourier_eval_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_add, mul_one] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PrimeCubeMurmurations/WeightSum.lean:224:42: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_add, fourier_eval_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PrimeCubeMurmurations/WeightSum.lean:255:17: This simp argument is unus
+ed:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⡿ [7672/7736] Running Mathlib.Algebra.Homology.ShortComplex.ExactFunctor (+ 0 mo
+⢿ [7674/7736] Running Mathlib.Algebra.Homology.ShortComplex.ConcreteCategory (+
+⣟ [7688/7736] Running Mathlib.NumberTheory.DirichletCharacter.Orthogonality (+ 0⚠ [7690/7736] Replayed PrimeCubeMurmurations.ImportsE
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.NumberTheory.Diri
+chletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.NumberTheory.Diri
+chletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.RingTheory.RootsO
+fUnity.AlgebraicallyClosed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Analysis.Complex.
+Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.NumberTheory.Arit
+hmeticFunction.Misc` from package `mathlib`, which is designed for use with the
+module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Algebra.Order.Che
+byshev` from package `mathlib`, which is designed for use with the module system
+; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.RingTheory.ZMod.U
+nitsCyclic` from package `mathlib`, which is designed for use with the module sy
+stem; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Data.Nat.Factoriz
+ation.Induction` from package `mathlib`, which is designed for use with the modu
+le system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Analysis.Specific
+Limits.Normed` from package `mathlib`, which is designed for use with the module
+ system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Analysis.SpecialF
+unctions.Pow.NNReal` from package `mathlib`, which is designed for use with the
+module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.GroupTheory.Index
+` from package `mathlib`, which is designed for use with the module system; cons
+ider adding `module` to the start of this file
+⚠ [7691/7736] Ran PrimeCubeMurmurations.ImportsE:irArts
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.NumberTheory.Diri
+chletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.NumberTheory.Diri
+chletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.RingTheory.RootsO
+fUnity.AlgebraicallyClosed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Analysis.Complex.
+Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Algebra.Order.Che
+byshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.RingTheory.ZMod.U
+nitsCyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Data.Nat.Factorization.Induction` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start ofthis file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.NNReal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations\ImportsE.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; cons
+ider adding `module` to the start of this file
+⚠ [7694/7736] Replayed PrimeCubeMurmurations.SecondMoment
+warning: PrimeCubeMurmurations/SecondMoment.lean:176:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/SecondMoment.lean:189:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/SecondMoment.lean:361:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/SecondMoment.lean:561:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [7700/7736] Replayed OddPowerMurmurations.SecondMomentOdd
+warning: OddPowerMurmurations/SecondMomentOdd.lean:49:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: OddPowerMurmurations/SecondMomentOdd.lean:62:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: OddPowerMurmurations/SecondMomentOdd.lean:186:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: OddPowerMurmurations/SecondMomentOdd.lean:350:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [7702/7736] Replayed PrimeCubeMurmurations.FMLimit
+warning: PrimeCubeMurmurations/FMLimit.lean:100:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:101:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:112:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:257:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:340:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:360:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:361:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:461:8: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:604:27: Unused tactic linter: `exact mul_nonneg hc (mul_nonneg (hwn b) (by positivity))` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeCubeMurmurations/FMLimit.lean:604:27: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic fals
+e`
+warning: PrimeCubeMurmurations/FMLimit.lean:763:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeCubeMurmurations/FMLimit.lean:792:71: This simp argument is unused:
+  u
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7706/7736] Replayed PrimeCubeMurmurations.AveragedSeries
+warning: PrimeCubeMurmurations/AveragedSeries.lean:338:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [7708/7736] Replayed PrimeCubeMurmurations.PerPrime
+warning: PrimeCubeMurmurations/PerPrime.lean:643:27: Unused tactic linter: `push
+_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [7710/7736] Replayed OddPowerMurmurations.PerPrimeOdd
+warning: OddPowerMurmurations/PerPrimeOdd.lean:399:27: Unused tactic linter: `pu
+sh_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [7714/7736] Replayed PrimeCubeMurmurations.Reductions
+warning: PrimeCubeMurmurations\Reductions.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for u
+se with the module system; consider adding `module` to the start of this file
+warning: PrimeCubeMurmurations/Reductions.lean:267:23: Unused tactic linter: `pu
+sh_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [7715/7736] Ran PrimeCubeMurmurations.Reductions:irArts
+warning: PrimeCubeMurmurations\Reductions.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for u
+se with the module system; consider adding `module` to the start of this file
+⚠ [7716/7736] Replayed OddPowerMurmurations.ReductionsOdd
+warning: OddPowerMurmurations/ReductionsOdd.lean:160:23: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (7736 jobs).
+'OddMurmurations.chi_pow_eq_one' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.card_units_pow_eq_one_le' depends on axioms: [propext, Classica
+l.choice, Quot.sound]
+'OddMurmurations.card_pow_roots' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.inner_pow_sum' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.Bsum_gauss_general' depends on axioms: [propext, Classical.choi
+ce, Quot.sound]
+'OddMurmurations.exists_chi_order' depends on axioms: [propext, Classical.choice
+, Quot.sound]
+'OddMurmurations.Bsum_coprime_general' depends on axioms: [propext, Classical.ch
+oice, Quot.sound]
+'OddMurmurations.phi_ne_one' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.Bsum_not_const_general' depends on axioms: [propext, Classical.
+choice, Quot.sound]
+'OddMurmurations.Bsum_not_const_odd' depends on axioms: [propext, Classical.choi
+ce, Quot.sound]
+'OddMurmurations.l_mul_eq_zero_iff' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.sq_eq_zero_of_l_mul' depends on axioms: [propext, Classical.cho
+ice, Quot.sound]
+'OddMurmurations.l_mul_pow_sub' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.l_mul_sub_one_iff' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.units_pow_l_mul_l' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.kloost_local' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.cond_iff' depends on axioms: [propext, Classical.choice, Quot.s
+ound]
+'OddMurmurations.val_eq' depends on axioms: [propext, Classical.choice, Quot.sou
+nd]
+'OddMurmurations.Bsum_teich_aux' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.card_pow_l_eq_one' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.sum_pow_l' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.Bsum_teich' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.sum_teichH_eq' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.B5_coprime' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.B5_prime_one_mod_five' depends on axioms: [propext, Classical.c
+hoice, Quot.sound]
+'OddMurmurations.B5_not_const' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.B5_twentyfive' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.B5_125_eq_zero' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.inv_pow_sq_ne_one' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.Rsum_gauss_expand' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.norm_Rsum_prime_general' depends on axioms: [propext, Classical
+.choice, Quot.sound]
+'OddMurmurations.Rcj_one' depends on axioms: [propext, Classical.choice, Quot.so
+und]
+'OddMurmurations.Rcj_mul' depends on axioms: [propext, Classical.choice, Quot.so
+und]
+'OddMurmurations.Wj_mul' depends on axioms: [propext, Classical.choice, Quot.sou
+nd]
+'OddMurmurations.Wj_prime_pow' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.Wj_prime_pow_vanish' depends on axioms: [propext, Classical.cho
+ice, Quot.sound]
+'OddMurmurations.tsum_Wj_prime_pow' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.Elocj_eq_of_not_dvd' depends on axioms: [propext, Classical.cho
+ice, Quot.sound]
+'OddMurmurations.norm_Rcj_le' depends on axioms: [propext, Classical.choice, Quo
+t.sound]
+'OddMurmurations.norm_Gt_mul_le' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.norm_Wj_prime_pow_le_two' depends on axioms: [propext, Classica
+l.choice, Quot.sound]
+'OddMurmurations.norm_Wj_prime_le' depends on axioms: [propext, Classical.choice
+, Quot.sound]
+'OddMurmurations.sBound_le' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.local_sum_le_j' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.sum_le_of_multiplicative_N' depends on axioms: [propext, Classi
+cal.choice, Quot.sound]
+'OddMurmurations.sum_norm_Wj_le' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.theoremD_odd' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.cnt_zero_odd' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.nu_zero_eq_one' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.delta_zero' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.Elocj_zero' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.fj_zero' depends on axioms: [propext, Classical.choice, Quot.so
+und]
+'OddMurmurations.cnt5_add_two' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.Eloc_curve_j5' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.card_unit_pow_one_primePow' depends on axioms: [propext, Classi
+cal.choice, Quot.sound]
+'OddMurmurations.card_unit_pow_one_le' depends on axioms: [propext, Classical.ch
+oice, Quot.sound]
+'OddMurmurations.card_unit_pow_roots_le' depends on axioms: [propext, Classical.
+choice, Quot.sound]
+'OddMurmurations.Qlocj_le' depends on axioms: [propext, Classical.choice, Quot.s
+ound]
+'OddMurmurations.Nq_eq_hc_j' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.secondMomentj_explicit' depends on axioms: [propext, Classical.
+choice, Quot.sound]
+'OddMurmurations.secondMomentj' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.ahatj_inversion' depends on axioms: [propext, Classical.choice,
+ Quot.sound]
+'OddMurmurations.ahatj_plancherel' depends on axioms: [propext, Classical.choice
+, Quot.sound]
+'OddMurmurations.sum_norm_ahatj_le_sqrt' depends on axioms: [propext, Classical.
+choice, Quot.sound]
+'OddMurmurations.ahatj_one' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.sum_norm_ahatj' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.cntj_mul' depends on axioms: [propext, Classical.choice, Quot.s
+ound]
+'OddMurmurations.νcj_mul' depends on axioms: [propext, Classical.choice, Quot.so
+und]
+'OddMurmurations.δAj_eq_δnj' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.δAj_prime_pow' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.δAj_eq_conv' depends on axioms: [propext, Classical.choice, Quo
+t.sound]
+'OddMurmurations.hlocj_vanish' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.norm_Rn_one_le' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.norm_hlocj_one_le' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.local_hwj_le' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.sum_hwj_le' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.summable_norm_δAj' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.fj_eq_tsum' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.lemma10j' depends on axioms: [propext, Classical.choice, Quot.s
+ound]
+'OddMurmurations.poisson_weightedj' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.massCj_eq' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.theoremBj_schwartz' depends on axioms: [propext, Classical.choi
+ce, Quot.sound]
+'OddMurmurations.psij_contDiff' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.Jphij_eq' depends on axioms: [propext, Classical.choice, Quot.s
+ound]
+'OddMurmurations.fourier_psijS' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.massesj_eq' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.theoremBj' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.num_approxj' depends on axioms: [propext, Classical.choice, Quo
+t.sound]
+'OddMurmurations.prop7j_explicit' depends on axioms: [propext, Classical.choice,
+ Quot.sound]
+'OddMurmurations.card_tsetj_le' depends on axioms: [propext, Classical.choice, Q
+uot.sound]
+'OddMurmurations.Ls_lej' depends on axioms: [propext, Classical.choice, Quot.sou
+nd]
+'OddMurmurations.Xterm_lej' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.prop7j' depends on axioms: [propext, Classical.choice, Quot.sou
+nd]
+'OddMurmurations.aDelta_eq_aCoefj' depends on axioms: [propext, Classical.choice
+, Quot.sound]
+'OddMurmurations.norm_δAj_le' depends on axioms: [propext, Classical.choice, Quo
+t.sound]
+'OddMurmurations.lemma9j' depends on axioms: [propext, Classical.choice, Quot.so
+und]
+'OddMurmurations.tsetj_filter_eq' depends on axioms: [propext, Classical.choice,
+ Quot.sound]
+'OddMurmurations.Ssumj_trunc' depends on axioms: [propext, Classical.choice, Quo
+t.sound]
+'OddMurmurations.SsumTj_lin' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.SlinTj_trunc' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.prop7j_reduced' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.gfunj_contDiff' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.abs_deriv_gfunj_le' depends on axioms: [propext, Classical.choi
+ce, Quot.sound]
+'OddMurmurations.gfunj_testFn' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.gsubj_comp' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.integral_gfunj' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.YKj_pow' depends on axioms: [propext, Classical.choice, Quot.so
+und]
+'OddMurmurations.gKj_prime' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.prime_averagej' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.denominatorj' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.integral_gsubj_eq' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.integral_denj_eq' depends on axioms: [propext, Classical.choice
+, Quot.sound]
+'OddMurmurations.abs_JKj_le' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.isBigO_YKj' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.YKj_ge' depends on axioms: [propext, Classical.choice, Quot.sou
+nd]
+'OddMurmurations.isBigO_log_YKj' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.Bgj_le' depends on axioms: [propext, Classical.choice, Quot.sou
+nd]
+'OddMurmurations.isBigO_invY12j' depends on axioms: [propext, Classical.choice,
+Quot.sound]
+'OddMurmurations.theoremA_finiteKj' depends on axioms: [propext, Classical.choic
+e, Quot.sound]
+'OddMurmurations.Jphij_eq_J1j' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.Jphij_decay' depends on axioms: [propext, Classical.choice, Quo
+t.sound]
+'OddMurmurations.JKj_sub_le' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.JKj_eq_avg' depends on axioms: [propext, Classical.choice, Quot
+.sound]
+'OddMurmurations.JKj_decay' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.J0j_eq_Jphij' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.theoremAj' depends on axioms: [propext, Classical.choice, Quot.
+sound]
+'OddMurmurations.theoremA_massesj' depends on axioms: [propext, Classical.choice
+, Quot.sound]
+'OddMurmurations.exponents_negativej' depends on axioms: [propext, Classical.cho
+ice, Quot.sound]
+'OddMurmurations.range_sharpj' depends on axioms: [propext, Classical.choice, Qu
+ot.sound]
+'OddMurmurations.zf_rangej' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.zf_grhj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.zf_table_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.zf_table_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.margin_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.e4j_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.Jddj_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.J1j_sym_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.JKj_sub_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.mainTerm_ratej' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMurmurations.theoremA_ratej' depends on axioms: [propext, Classical.choice, Quot.sound]

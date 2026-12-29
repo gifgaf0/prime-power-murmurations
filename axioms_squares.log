@@ -1,0 +1,13 @@
+'CubeMurmurations.Squares.card_sq_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeMurmurations.Squares.Qloc2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeMurmurations.Squares.secondMoment2_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeMurmurations.Squares.secondMoment2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeMurmurations.Squares.ahat2_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeMurmurations.Squares.ahat2_plancherel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeMurmurations.Squares.ahat2_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeMurmurations.Squares.sum_norm_ahat2' depends on axioms: [propext, Classical.choice, Quot.sound]
+secondMoment2 : ∀ (ε : ℝ),
+  0 < ε → ∃ C, 0 < C ∧ ∀ (n : ℕ) [inst : NeZero n] (t : ℤ), ∑ u, ↑(aCoef2 n t ↑u) ^ 2 ≤ C * ↑n ^ (1 + ε)
+sum_norm_ahat2 : ∀ (ε : ℝ),
+  0 < ε → ∃ C, 0 < C ∧ ∀ (n : ℕ) [inst : NeZero n] (t : ℤ), ∑ χ, ‖ahat2 n t χ‖ ≤ C * ↑n ^ (1 / 2 + ε)
+ahat2_one : ∀ (n : ℕ) [inst : NeZero n] (t : ℤ), ahat2 n t 1 = δn2 n t

@@ -6,3 +6,5 @@ import EvenPowerMurmurations.TopLevel
 import EvenPowerMurmurations.Separation
 import EvenPowerMurmurations.SecondMomentEven
 import EvenPowerMurmurations.CurveFour
+import EvenPowerMurmurations.GcdCollapse
+import EvenPowerMurmurations.PiOverFour

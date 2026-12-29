@@ -16,8 +16,8 @@ if grep -En "sorryAx|error:" "$TMP"; then
   echo "FAILED: non-standard axiom or error detected"
   exit 1
 fi
-if [ "$COUNT" -ne 77 ]; then
-  echo "FAILED: expected 77 declarations, got $COUNT"
+if [ "$COUNT" -ne 87 ]; then
+  echo "FAILED: expected 87 declarations, got $COUNT"
   exit 1
 fi
 

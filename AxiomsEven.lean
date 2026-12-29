@@ -77,3 +77,13 @@ open EvenMurmurations
 #print axioms sum_conic
 #print axioms sum_cubic
 #print axioms card_quartic_eq
+#print axioms pow_eq_one_iff_gcd
+#print axioms exists_pow_eq_of_gcd
+#print axioms card_fibre_eq_card_ker
+#print axioms card_pow_eq_gcd
+#print axioms card_pow_units
+#print axioms card_pow_eq_gcd_zmod
+#print axioms card_curve_gcd
+#print axioms even_gcd_iff
+#print axioms Wj_two_zero_eq_wA
+#print axioms tendsto_sum_Wj_even_zero
